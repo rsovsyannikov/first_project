@@ -1,9 +1,10 @@
 <style>
 		body {
 		background-color: lightblue;}
-		h1 {
+		hl {
 				color: white;
 				text-align: center;
+				background-color: lightgreen;
 		}
 		p {
 				font-family: veranda;
